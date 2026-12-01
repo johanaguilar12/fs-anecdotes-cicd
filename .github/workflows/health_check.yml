@@ -1,0 +1,17 @@
+name: Periodic Health Check
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 7 * * *'
+
+jobs:
+  health_check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Anecdotes health endpoint
+        uses: Jtalk/url-health-check-action@e7d5ebdc9027fbf494d2d034f3e8fc78f8b7a2b9
+        with:
+          url: https://fs-anecdotes-cicd.onrender.com/health
+          max-attempts: 4
+          retry-delay: 10s

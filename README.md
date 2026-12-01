@@ -2,6 +2,10 @@
 
 Full-stack Anecdotes application (React 19 + Zustand frontend and Express REST API backend in a single repository) with an automated GitHub Actions CI/CD pipeline for Full Stack Open Part 11 (Exercises 21–22).
 
+## Deployed Application
+
+- Production URL (Render): https://fs-anecdotes-cicd.onrender.com
+
 ## Scripts
 
 - `npm install` — Install dependencies
