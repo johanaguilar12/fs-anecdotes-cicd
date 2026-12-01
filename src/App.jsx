@@ -19,6 +19,7 @@ const App = () => {
       <Filter />
       <AnecdoteList />
       <AnecdoteForm />
+      <footer>Full Stack Open — Part 11 CI/CD Pipeline</footer>
     </div>
   )
 }
